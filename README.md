@@ -1,66 +1,34 @@
-# 🌐 KhangNguyen.com - Personal Portfolio
+# Khang Nguyen | Personal Portfolio
 
-Welcome to my personal portfolio website! This site showcases my skills, projects, and experience as I continue my journey in Computer Science — from my foundations at Nashville State Community College to studying at the University of Illinois Chicago.
+[Portfolio](https://khangn65719.github.io/Personal-Portfolio/Index.html) · [Résumé](pdf/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/khangn445) · [GitHub](https://github.com/KhangN65719) · [Email](mailto:KhangN44345@gmail.com)
 
----
+I’m a Computer Science student at the University of Illinois Chicago, graduating in May 2027. I transferred from Nashville State Community College and am looking for backend and systems software engineering roles.
 
-## 📌 Table of Contents
+## Featured projects
 
-- [About Me](#about-me)
-- [Projects](#projects)
-- [Contact](#contact)
+### Event-Driven HTTP Server
+*C · Linux · TCP sockets · epoll*
 
----
+I built an HTTP/1.1 server in C that handles multiple TCP connections on one thread using Linux epoll. It serves files through a fixed 1 KiB buffer and exposes five endpoints, including `/stats` for request counts, errors and bytes sent.
 
-## 👨‍💻 About Me
+### [ScholarChain](https://github.com/KhangN65719/ScholarChain) | AI-Driven Course Project
+*Scala 3 · AWS · Terraform · Spark · Claude Code*
 
-I'm a Computer Science student at the University of Illinois Chicago (UIC), a top public research university with a rigorous CS program covering everything from systems and algorithms to software design and programming language theory. Graduating May 2027.
+I directed AI agents that wrote and tested a Scala service for exploring research collaborations. I reviewed the results, approved changes and deployed the service on Amazon ECS with Terraform. I loaded 32,225 vertices and 135,788 edges into Amazon Neptune and ran a 7,428-request load test with up to 48 concurrent clients.
 
-My CS journey started at Nashville State Community College, where I spent a year building a strong foundation in C++ — learning syntax, control structures, and core data structures like arrays and vectors — before transferring to UIC to go deeper.
+### [Hospital Database System](https://github.com/KhangN65719/Hospital-Database-System)
+*MySQL · SQL · Views · Triggers*
 
-I have a strong interest in backend development and problem-solving, and I enjoy building projects that are clean, well-structured, and purposeful. Outside of coding, I enjoy exercising, reading, and cooking — activities that help me stay balanced and think creatively.
+I designed a 16-table MySQL database for patient care and billing. Three views report on treatment, staff workloads and balances. The billing view totals charges and payments separately to avoid double-counting. Three triggers reject invalid discharge dates, nonpositive charges and overpayments.
 
----
+### Homelab
+*Debian Linux · Docker Compose · Tailscale · mergerfs*
 
-## 🛠️ Technologies
+I run 15+ containers on a Debian server with Docker Compose. I monitor uptime, resource use and drive health, manage remote access with SSH keys and Tailscale, and automate transfers from SSD staging to a 4 TB hard drive using a shared storage path.
 
-Here are the technologies and tools I work with:
+## Technical skills
 
-- **Languages**: C++, C, Python, Go
-- **Backend**: HTTP APIs, GORM, SQLite
-- **Web**: HTML, CSS, JavaScript
-- **Data & Analysis**: SQL, Matplotlib
-- **Tools & Version Control**: Git, GitHub
-
----
-
-## 🚀 Projects
-
-### 1. **URL Shortener** — *Go, net/http, GORM, SQLite*
-A backend service for shortening and redirecting URLs. It accepts URL submissions, stores mappings in SQLite, and separates HTTP handlers from storage. This project is in progress.
-
-### 2. **Campus Pathfinding System** — *C++, Graphs, Dijkstra's Algorithm, JSON*
-A navigation tool that computes the shortest walking route between campus buildings using Dijkstra's algorithm. Parses JSON map data to construct a weighted adjacency-list graph and handles real-world constraints like blocked paths and ignored vertices. Built with reusable, well-structured graph classes focused on clean separation of concerns and performance.
-
-### 3. **Chicago Traffic Camera Data Analysis** — *Python, SQLite, SQL, Matplotlib*
-An interactive, menu-driven application for exploring and analyzing thousands of Chicago traffic camera violation records stored in SQLite. Features complex SQL queries for trends by camera, intersection, and date, alongside Matplotlib visualizations plotting time-series data and geographic camera locations on a city map.
-
----
-
-## 📫 Contact
-
-Feel free to connect with me:
-
-- 📧 **Email**: [KhangN44345@gmail.com](mailto:KhangN44345@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com/in/khang-nguyen-b044ba279](https://www.linkedin.com/in/khang-nguyen-b044ba279)
-- 💻 **GitHub**: [github.com/KhangN65719](https://github.com/KhangN65719)
-
----
-
-## 📄 Resume
-
-You can view or download my resume [here](pdf/resume.pdf).
-
----
-
-Thanks for visiting! 👋
+- **Languages** — Go (Golang), Java, C, C++, Python, SQL, Bash
+- **Backend and data** — REST APIs, HTTP, TCP/IP, JSON, MySQL, SQLite
+- **Infrastructure** — Linux, Docker, Docker Compose, AWS (ECS, SQS, Neptune), Terraform, Railway
+- **Tools and testing** — Git, GitHub, Maven, JUnit, Google Test, load testing

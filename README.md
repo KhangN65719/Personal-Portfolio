@@ -2,7 +2,7 @@
 
 [Portfolio](https://khangn65719.github.io/Personal-Portfolio/Index.html) · [Résumé](pdf/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/khangn445) · [GitHub](https://github.com/KhangN65719) · [Email](mailto:KhangN44345@gmail.com)
 
-I’m a Computer Science student at the University of Illinois Chicago, graduating in May 2027. I transferred from Nashville State Community College and am looking for backend and systems software engineering roles.
+I’m pursuing a B.S. in Computer Science at the University of Illinois Chicago and expect to graduate in May 2027. I transferred from Nashville State Community College and am looking for backend and systems software engineering roles.
 
 ## Featured projects
 
